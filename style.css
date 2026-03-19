@@ -1,0 +1,58 @@
+body{
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+      background-color: #faece2;
+}
+
+h1{
+  font-size: 3em;
+  margin-bottom: 0.2em;
+  color: #942923;
+}
+
+h2{
+    color: #942923;
+    display: inline-block;
+}
+
+button {
+    background-color:  #f3bc90;
+    margin: 1em;
+    padding: 1.5em;
+    font-size: 1.5em;
+    border-radius: 50px;
+    border: 2px solid #9a5828;
+    color: #942923;
+    
+}
+
+#tombola {
+  background-color: #d9622f;
+  color: #942923;
+  border-radius: 8px;
+  border: 8px solid #9a5828;
+}
+
+.container {
+    max-width: 900px;
+  margin-inline: auto;
+  text-align: center;
+}
+
+.casella {
+  display: inline-block;
+  width: 7%;
+  position: relative;
+  border: 2px solid #9a5828;
+  border-radius: 50%;
+  cursor: pointer;
+  text-align: center;
+  padding: 10px;
+  font-weight: bold;
+  background-color: #faece2;
+}
+
+
+.evidenzia{
+    background-color: #f3bc90;
+}
+
